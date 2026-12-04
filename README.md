@@ -5,7 +5,7 @@
 Tienen cráneo.
 
 ### Mamíferos
-![caballo](horse.jpg)
+![mamiferos](clasmamif.png)
 
 ### Reptiles
 
