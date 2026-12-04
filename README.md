@@ -5,8 +5,7 @@
 Tienen cráneo.
 
 ### Mamíferos
-![Mono en la naturaleza](https://img.freepik.com/foto-gratis/hermoso-mono-pasando-tiempo-naturaleza_23-2150754571.jpg)
-
+![caballo]https://i.pinimg.com/736x/0f/07/58/0f0758d43602c75f67c94ada35dca31a.jpg
 ### Reptiles
 
 Visita el [Zoo de Barcelona](https://www.zoobarcelona.cat/es).
