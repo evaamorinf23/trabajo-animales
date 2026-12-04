@@ -34,4 +34,4 @@ Aves es una clase de animales vertebrados homeotermos con los miembros anteriore
 
 ## Invertebrados
 
-No tienen <span style="color:green">cráneo</span>.
+No tienen ${\color{green}\text{craneo}}$
