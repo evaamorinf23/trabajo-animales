@@ -5,7 +5,8 @@
 Tienen cráneo.
 
 ### Mamíferos
-![caballo]https://i.pinimg.com/736x/0f/07/58/0f0758d43602c75f67c94ada35dca31a.jpg
+![caballo](horse.jpg)
+
 ### Reptiles
 
 Visita el [Zoo de Barcelona](https://www.zoobarcelona.cat/es).
